@@ -144,7 +144,7 @@ function Footer(): React$Node {
 
               <li role="listitem" className={stylex(styles.linkElement)}>
                 <a
-                  href="https://www.linkedin.com/company/serpa-cloud/"
+                  href="https://www.linkedin.com/company/serpa-ai"
                   target="_blank"
                   rel="noreferrer"
                   className={stylex(styles.link)}
@@ -161,28 +161,6 @@ function Footer(): React$Node {
                   className={stylex(styles.link)}
                 >
                   X (Twitter)
-                </a>
-              </li>
-
-              <li role="listitem" className={stylex(styles.linkElement)}>
-                <a
-                  href="https://www.instagram.com/serpacloud/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className={stylex(styles.link)}
-                >
-                  Instagram
-                </a>
-              </li>
-
-              <li role="listitem" className={stylex(styles.linkElement)}>
-                <a
-                  href="https://www.tiktok.com/@serpacloud"
-                  target="_blank"
-                  rel="noreferrer"
-                  className={stylex(styles.link)}
-                >
-                  Tiktok
                 </a>
               </li>
             </ul>

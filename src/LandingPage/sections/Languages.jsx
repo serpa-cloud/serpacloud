@@ -389,7 +389,7 @@ function Languages(): React$Node {
           </div>
 
           <div className={stylex(styles.toolbar)}>
-            <a href="https://app.serpa.cloud/session/signup" className={stylex(styles.mainButton)}>
+            <a href="/contact" className={stylex(styles.mainButton)}>
               {intl.formatMessage({ id: 'landing.signup.callToAction' })}
             </a>
           </div>

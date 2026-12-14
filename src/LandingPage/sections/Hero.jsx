@@ -205,10 +205,7 @@ function Hero(): React$Node {
               {intl.formatMessage({ id: 'landing.hero.description' })}
             </p>
             <div className={stylex(styles.toolbar)}>
-              <a
-                href="https://app.serpa.cloud/session/signup"
-                className={stylex(styles.mainButton)}
-              >
+              <a href="/contact" className={stylex(styles.mainButton)}>
                 {intl.formatMessage({ id: 'landing.hero.callToAction' })}
               </a>
             </div>

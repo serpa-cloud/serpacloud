@@ -95,7 +95,7 @@ async function renderReactApp(req, res) {
 
             <link
               rel="stylesheet"
-              href="https://fonts.sandbox.google.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+              href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
             />
             <link rel="manifest" href="/manifest.json" />
             <title>{getDocumentTitle(req.originalUrl, isEnglish ? 'en' : 'es')}</title>

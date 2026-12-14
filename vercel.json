@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "yarn install --ignore-engines",
+  "buildCommand": "CI=false ASSET_PATH=/ npm run build",
+  "outputDirectory": "build",
+  "rewrites": [{ "source": "/((?!static/|fonts/).*)", "destination": "/index.html" }]
+}

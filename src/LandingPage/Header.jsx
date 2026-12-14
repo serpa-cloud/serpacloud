@@ -131,15 +131,6 @@ function Header(): React$Node {
           </a>
 
           <div className={stylex(styles.links)}>
-            <a
-              target="_blank"
-              rel="noreferrer"
-              href="https://docs.serpa.cloud"
-              className={stylex(styles.singleLink)}
-            >
-              {intl.formatMessage({ id: 'docs' })}
-            </a>
-
             <a href="/tutorials" className={stylex(styles.singleLink)}>
               {intl.formatMessage({ id: 'tutorials' })}
             </a>
@@ -150,7 +141,7 @@ function Header(): React$Node {
           </div>
         </div>
         <div className={stylex(styles.links)}>
-          <a href="https://app.serpa.cloud/session/signup" className={stylex(styles.button)}>
+          <a href="/contact" className={stylex(styles.button)}>
             {intl.formatMessage({ id: 'signup' })}
           </a>
         </div>
@@ -164,15 +155,6 @@ function Header(): React$Node {
       </header>
       {open && (
         <nav className={stylex(styles.menu)}>
-          <a
-            target="_blank"
-            rel="noreferrer"
-            href="https://docs.serpa.cloud"
-            className={stylex(styles.singleLinkMenu)}
-          >
-            {intl.formatMessage({ id: 'docs' })}
-          </a>
-
           <a href="/tutorials" className={stylex(styles.singleLinkMenu)}>
             {intl.formatMessage({ id: 'tutorials' })}
           </a>
