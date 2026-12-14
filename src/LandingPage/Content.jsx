@@ -107,7 +107,7 @@ function Content(): React$Node {
           <div className={stylex(styles.heroImageContainer)}>
             <animated.img
               src={calabi}
-              alt="Decentralized Cloud Computing"
+              alt="AI app deployment cloud"
               className={stylex(styles.heroImage)}
               style={calabiStyles}
             />

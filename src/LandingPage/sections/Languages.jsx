@@ -4,14 +4,14 @@ import { memo } from 'react';
 import { useIntl } from 'react-intl';
 import stylex from '@serpa-cloud/stylex';
 
+import { ReactComponent as ChatGptIcon } from '../assets/chatgpt.svg';
+import { ReactComponent as ClaudeIcon } from '../assets/claude.svg';
+import { ReactComponent as CodexIcon } from '../assets/codex.svg';
 import { ReactComponent as DockerLandingIcon } from '../assets/dockerLanding.svg';
 import { ReactComponent as GoIcon } from '../assets/gon.svg';
 import { ReactComponent as JsIcon } from '../assets/js.svg';
 import { ReactComponent as NodeIcon } from '../assets/node.svg';
-import { ReactComponent as PhpIcon } from '../assets/php.svg';
 import { ReactComponent as PythonIcon } from '../assets/python.svg';
-import { ReactComponent as RustIcon } from '../assets/rust.svg';
-import { ReactComponent as SpringIcon } from '../assets/spring.svg';
 
 import { Icon, Flexbox } from '../../shared';
 
@@ -294,15 +294,13 @@ function Languages(): React$Node {
             <DockerLandingIcon width={120} height={120} className={stylex(styles.svgIcon)} />
             <GoIcon width={120} height={120} className={stylex(styles.svgIcon)} />
             <PythonIcon width={120} height={120} className={stylex(styles.svgIcon)} />
-
             <NodeIcon width={120} height={120} className={stylex(styles.svgIcon)} />
-            <SpringIcon width={120} height={120} className={stylex(styles.svgIcon)} />
-
-            <div className={stylex(styles.ghostIcon)} />
-            <PhpIcon width={120} height={120} className={stylex(styles.svgIcon)} />
             <JsIcon width={120} height={120} className={stylex(styles.svgIcon)} />
 
-            <RustIcon width={120} height={120} className={stylex(styles.svgIcon)} />
+            <div className={stylex(styles.ghostIcon)} />
+            <ClaudeIcon width={120} height={120} className={stylex(styles.svgIcon)} />
+            <ChatGptIcon width={120} height={120} className={stylex(styles.svgIcon)} />
+            <CodexIcon width={120} height={120} className={stylex(styles.svgIcon)} />
             <div className={stylex(styles.ghostIcon)} />
           </div>
 
